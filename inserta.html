@@ -1,0 +1,52 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+   "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+
+<head>
+  <title></title>
+</head>
+
+<body>
+    <center>  <h1>Insertar un registro</h1>
+<br></center>
+
+
+<FORM METHOD="POST" ACTION="insertar.php">
+    
+    
+    <h3>Nombre </h3>
+<label form="nombre">Nombre:</label>
+    <input name="nombre" type="text" value=""  size="40" maxlength="40"
+placeholder="Nombre ">
+    
+<h3>Apellido paterno</h3>
+<label form="apaterno">apellidos</label>    
+<input name="apaterno" type="text" value=""  size="40" maxlength="40"  
+placeholder="apaterno ">    
+    
+<input name="amaterno" type="text" value=""  size="40" maxlength="40"  
+placeholder="amaterno "> 
+
+ <h3>edad</h3>
+<label form="number">edad:</label>
+<input type="number" name="edad" min="1" max="25" step="1">
+
+<label form="number">peso:</label>
+<input type="number" name="peso" min="1" max="125" step=".2">
+
+<label form="number">talla</label>
+<input type="number" name="talla" min="1" max="3" step=".1">
+
+
+
+
+
+<br><br>
+
+<INPUT TYPE="SUBMIT" value="Insertar">
+</FORM>
+
+
+</body>
+
+</html>
